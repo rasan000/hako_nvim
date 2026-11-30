@@ -16,7 +16,7 @@ map({ "n", "x" }, "c", '"_c', opts)
 map({ "n" }, "C", '"_C', opts)
 
 -- sepalate window
-map({ "n","v" }, "<C-w><CR>", "<Cmd>vsplit<CR>", opts)
+map({ "n", "v" }, "<C-w><CR>", "<Cmd>vsplit<CR>", opts)
 
 -- movement
 map({ "n", "v" }, "H", "^", opts)
@@ -27,7 +27,7 @@ map({ "n", "v" }, "L", "$", opts)
 map({ "n" }, "x", '"_x', opts)
 map({ "n" }, "X", '"_X', opts)
 
--- ; と : の入れ替え
+-- ; と : の入れ替え (JISキーボードでは不要)
 map({ "n", "v" }, ";", ":", opts)
 map({ "n", "v" }, ":", ";", opts)
 
