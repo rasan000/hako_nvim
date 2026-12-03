@@ -29,13 +29,13 @@ return {
 			lsp_format = "fallback",
 		},
 
-		-- auto format
-		format_on_save = { timeout_ms = 500 },
-		formatters = {
-			shfmt = {
-				append_args = { "-i", "2" },
-			},
-		},
+		-- 自動formatは意図せぬ差分が出る可能性が高いので、OFFにしておく
+		-- format_on_save = { timeout_ms = 500 },
+		-- formatters = {
+		-- 	shfmt = {
+		-- 		append_args = { "-i", "2" },
+		-- 	},
+		-- },
 	},
 	event = { "BufWritePre" },
 	cmd = { "ConformInfo" },

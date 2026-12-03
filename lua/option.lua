@@ -39,7 +39,7 @@ opt.incsearch = true
 opt.undofile = true
 
 -- シェル
-opt.shell = "/usr/bin/zsh"
+opt.shell = vim.fn.exepath("zsh") ~= "" and vim.fn.exepath("zsh") or vim.o.shell
 
 -- hilight yank
 vim.api.nvim_create_autocmd("TextYankPost", {
