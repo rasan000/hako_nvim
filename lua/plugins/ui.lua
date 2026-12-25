@@ -4,11 +4,11 @@ return {
         main = "ibl",
         config = function()
             local highlight = {
-                "Whitespace",
+                "IblIndentDim",
             }
             local hooks = require("ibl.hooks")
             hooks.register(hooks.type.HIGHLIGHT_SETUP, function()
-                vim.api.nvim_set_hl(0, "Whitespace", { fg = "#363a42" })
+                vim.api.nvim_set_hl(0, "IblIndentDim", { fg = "#363a42" })
             end)
             require("ibl").setup({
                 indent = {

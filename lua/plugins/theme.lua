@@ -7,10 +7,14 @@ return { -- color scheme
 		config = function()
 			require("tokyonight").setup({
 				transparent = true,
-				-- styles = {
-				-- 	sidebars = "transparent",
-				-- 	floats = "transparent",
-				-- },
+				styles = {
+					sidebars = "transparent",
+					floats = "transparent",
+				},
+				on_highlights = function(hl, c)
+					-- listchars (tab / trail / nbsp) を見やすくする
+					hl.Whitespace = { fg = c.dark3 }
+				end,
 			})
 			vim.cmd([[colorscheme tokyonight-moon]])
 		end,
@@ -41,8 +45,8 @@ return { -- color scheme
 					"fileformat",
 					"filetype",
 					{
-						require("noice").api.statusline.mode.get,
-						cond = require("noice").api.statusline.mode.has,
+						-- require("noice").api.statusline.mode.get,
+						-- cond = require("noice").api.statusline.mode.has,
 						color = {
 							fg = "#ff9e64",
 						},

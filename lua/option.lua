@@ -38,6 +38,14 @@ opt.incsearch = true
 -- undo
 opt.undofile = true
 
+-- whitespace
+opt.list = true
+opt.listchars = {
+  tab = "▸ ",
+  trail = "·",
+  nbsp = "+",
+}
+
 -- シェル
 opt.shell = vim.fn.exepath("zsh") ~= "" and vim.fn.exepath("zsh") or vim.o.shell
 
