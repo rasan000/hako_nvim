@@ -50,7 +50,6 @@ map("n", "<F3>", ":set relativenumber!<CR>", opts)
 
 -- no hilight
 map("n", "<ESC><ESC>", "<Cmd>noh<CR>", opts)
-map("n", "<leader>n", "<Cmd>noh<CR>", opts)
 
 -- comment
 map("n", "<leader>/", "gcc", { remap = true, silent = true })

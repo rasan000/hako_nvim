@@ -7,10 +7,11 @@ return { -- color scheme
 		config = function()
 			require("tokyonight").setup({
 				transparent = true,
-				styles = {
-					sidebars = "transparent",
-					floats = "transparent",
-				},
+                -- 透明にすると、候補などがみにくくなるのでやめる
+				-- styles = {
+				-- 	sidebars = "transparent",
+				-- 	floats = "transparent",
+				-- },
 				on_highlights = function(hl, c)
 					-- listchars (tab / trail / nbsp) を見やすくする
 					hl.Whitespace = { fg = c.dark3 }
